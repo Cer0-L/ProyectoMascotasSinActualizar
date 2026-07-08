@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Huellas",
+    "slug": "huellas",
+    "icon": "./assets/logo.png",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2563EB"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "a3316cbe-25bb-469a-a037-0c7a9a862e33"
+      }
+    }
+  }
+}
