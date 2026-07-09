@@ -8,6 +8,9 @@
       "resizeMode": "contain",
       "backgroundColor": "#2563EB"
     },
+    "android": {
+      "package": "com.huellas.mascotasperdidas"
+    },
     "plugins": [
       "@react-native-community/datetimepicker"
     ],
